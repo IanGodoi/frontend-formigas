@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/1m3_93-i3224l.css","style"]
+:HL["/_next/static/chunks/41r_r84k3lo2r.css","style"]
+:HL["/_next/static/chunks/02ii1-4ln4qw5.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"slug","param":{"type":"c","key":"about/team/rafael-ribeiro","siblings":["como-plantamos","components","contato","context","data","miniflorestas","o-que-as-miniflorestas-fazem","onde-estao","percurso-pedagogico","perguntas-frequentes","publicacoes","sobre","utils"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"0TK8p5JK0BmPoVzlFqZcM"}
